@@ -1,0 +1,22 @@
+{
+    "name": "Kleinanzeigen Filters",
+    "description": "Adds extra filters to the Kleinanzeigen filters menu.",
+    "version": "1.0",
+    "manifest_version": 3,
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.kleinanzeigen.de/s*"
+            ],
+            "js": [
+                "filter.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+
+    "permissions": [
+        "scripting",
+        "storage"
+    ]
+}
